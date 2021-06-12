@@ -2,4 +2,4 @@
 
 my program does thing
 
-`<button> pog </button>`
+<button> pog </button>
